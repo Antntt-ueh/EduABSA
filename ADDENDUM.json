@@ -1,0 +1,242 @@
+{
+ "model_dir": "/content/drive/MyDrive/EduABSA_runs_A/20261122T022829200130Z/models",
+ "split_sizes": {
+  "train": 3381,
+  "val": 597,
+  "test": 2500
+ },
+ "check_acsa_test_macro_f1": 0.738955600225205,
+ "full_train_metrics": {
+  "acsa_reference_s42": {
+   "train": 0.8982149558569167,
+   "val": 0.7360762797036973,
+   "test": 0.738955600225205,
+   "gap_train_val": 0.16213867615321942,
+   "gap_train_test": 0.15925935563171167
+  },
+  "acsa_reference_s13": {
+   "train": 0.8423530398721688,
+   "val": 0.7007688434917444,
+   "test": 0.7073932160029562,
+   "gap_train_val": 0.1415841963804244,
+   "gap_train_test": 0.13495982386921257
+  },
+  "acsa_reference_s7": {
+   "train": 0.9072700592589884,
+   "val": 0.764175727598011,
+   "test": 0.7448094745878199,
+   "gap_train_val": 0.1430943316609774,
+   "gap_train_test": 0.16246058467116853
+  },
+  "acd": {
+   "train": 0.8510791737495492,
+   "val": 0.7858156028368795,
+   "test": 0.7611733776117338,
+   "gap_train_val": 0.06526357091266977,
+   "gap_train_test": 0.08990579613781546
+  },
+  "bio": {
+   "train": 0.7964241990252016,
+   "val": 0.6336388407233093,
+   "test": 0.6121975866373418,
+   "gap_train_val": 0.16278535830189222,
+   "gap_train_test": 0.18422661238785976
+  }
+ },
+ "subword_audit": {
+  "train": {
+   "words": 151170,
+   "words_zero_subword": 0,
+   "gold_spans": 21097,
+   "gold_spans_with_zero_subword_word": 0,
+   "n_reviews": 3381,
+   "reviews_over_max_len": 25,
+   "gold_spans_lost_to_truncation": 134,
+   "gold_spans_lost_ASP": 39,
+   "gold_spans_lost_OPI": 95
+  },
+  "val": {
+   "words": 27689,
+   "words_zero_subword": 0,
+   "gold_spans": 3842,
+   "gold_spans_with_zero_subword_word": 0,
+   "n_reviews": 597,
+   "reviews_over_max_len": 5,
+   "gold_spans_lost_to_truncation": 11,
+   "gold_spans_lost_ASP": 3,
+   "gold_spans_lost_OPI": 8
+  },
+  "test": {
+   "words": 114820,
+   "words_zero_subword": 0,
+   "gold_spans": 15988,
+   "gold_spans_with_zero_subword_word": 0,
+   "n_reviews": 2500,
+   "reviews_over_max_len": 23,
+   "gold_spans_lost_to_truncation": 99,
+   "gold_spans_lost_ASP": 37,
+   "gold_spans_lost_OPI": 62
+  }
+ },
+ "pipeline_complaint": {
+  "n_categories": 19,
+  "spearman": 0.9596491228070174,
+  "top5_overlap": 4,
+  "mae_pp": 5.544559640304249,
+  "n_pipeline_pairs": 7459,
+  "table": [
+   {
+    "category": "Course - Assessment",
+    "n_gold": 492,
+    "n_pipeline": 547,
+    "gold_rate": 0.4736,
+    "pipeline_rate": 0.4899,
+    "diff_pp": 1.6368
+   },
+   {
+    "category": "Course - Content",
+    "n_gold": 486,
+    "n_pipeline": 573,
+    "gold_rate": 0.3086,
+    "pipeline_rate": 0.2321,
+    "diff_pp": -7.653
+   },
+   {
+    "category": "Course - Course materials",
+    "n_gold": 219,
+    "n_pipeline": 237,
+    "gold_rate": 0.3425,
+    "pipeline_rate": 0.4051,
+    "diff_pp": 6.2598
+   },
+   {
+    "category": "Course - Difficulty",
+    "n_gold": 618,
+    "n_pipeline": 677,
+    "gold_rate": 0.2443,
+    "pipeline_rate": 0.2999,
+    "diff_pp": 5.5516
+   },
+   {
+    "category": "Course - Learning activity",
+    "n_gold": 316,
+    "n_pipeline": 388,
+    "gold_rate": 0.3956,
+    "pipeline_rate": 0.451,
+    "diff_pp": 5.5461
+   },
+   {
+    "category": "Course - Overall",
+    "n_gold": 947,
+    "n_pipeline": 924,
+    "gold_rate": 0.3136,
+    "pipeline_rate": 0.29,
+    "diff_pp": -2.3579
+   },
+   {
+    "category": "Course - Technology & tools",
+    "n_gold": 31,
+    "n_pipeline": 46,
+    "gold_rate": 0.5484,
+    "pipeline_rate": 0.413,
+    "diff_pp": -13.5344
+   },
+   {
+    "category": "Course - Workload",
+    "n_gold": 218,
+    "n_pipeline": 187,
+    "gold_rate": 0.6422,
+    "pipeline_rate": 0.8396,
+    "diff_pp": 19.737
+   },
+   {
+    "category": "Staff - Attitude",
+    "n_gold": 433,
+    "n_pipeline": 555,
+    "gold_rate": 0.2979,
+    "pipeline_rate": 0.2685,
+    "diff_pp": -2.9453
+   },
+   {
+    "category": "Staff - Helpfulness",
+    "n_gold": 277,
+    "n_pipeline": 275,
+    "gold_rate": 0.148,
+    "pipeline_rate": 0.1309,
+    "diff_pp": -1.7105
+   },
+   {
+    "category": "Staff - Knowledge & skills",
+    "n_gold": 129,
+    "n_pipeline": 119,
+    "gold_rate": 0.1473,
+    "pipeline_rate": 0.0924,
+    "diff_pp": -5.485
+   },
+   {
+    "category": "Staff - Overall",
+    "n_gold": 805,
+    "n_pipeline": 855,
+    "gold_rate": 0.2174,
+    "pipeline_rate": 0.2117,
+    "diff_pp": -0.5695
+   },
+   {
+    "category": "Staff - Personal traits",
+    "n_gold": 294,
+    "n_pipeline": 361,
+    "gold_rate": 0.1156,
+    "pipeline_rate": 0.1025,
+    "diff_pp": -1.3153
+   },
+   {
+    "category": "Staff - Teaching",
+    "n_gold": 915,
+    "n_pipeline": 1202,
+    "gold_rate": 0.3945,
+    "pipeline_rate": 0.3544,
+    "diff_pp": -4.0126
+   },
+   {
+    "category": "University - Campus & facilities",
+    "n_gold": 100,
+    "n_pipeline": 109,
+    "gold_rate": 0.07,
+    "pipeline_rate": 0.0826,
+    "diff_pp": 1.2569
+   },
+   {
+    "category": "University - Information & services",
+    "n_gold": 37,
+    "n_pipeline": 54,
+    "gold_rate": 0.2703,
+    "pipeline_rate": 0.2037,
+    "diff_pp": -6.6567
+   },
+   {
+    "category": "University - Other",
+    "n_gold": 33,
+    "n_pipeline": 95,
+    "gold_rate": 0.2424,
+    "pipeline_rate": 0.1368,
+    "diff_pp": -10.5582
+   },
+   {
+    "category": "University - Overall",
+    "n_gold": 120,
+    "n_pipeline": 175,
+    "gold_rate": 0.05,
+    "pipeline_rate": 0.0686,
+    "diff_pp": 1.8571
+   },
+   {
+    "category": "University - Social engagement & activities",
+    "n_gold": 46,
+    "n_pipeline": 48,
+    "gold_rate": 0.1087,
+    "pipeline_rate": 0.0417,
+    "diff_pp": -6.7029
+   }
+  ]
+ }
+}
